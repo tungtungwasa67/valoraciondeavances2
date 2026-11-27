@@ -1,0 +1,1314 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tendencias Cultura Pop Prepa 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-cream: #FFF8F0;
+      --bg-peach: #FFF0E0;
+      --surface: #FFFFFF;
+      --surface-warm: #FDF3E7;
+      --primary: #E05A2B;
+      --primary-dark: #B8421A;
+      --primary-light: #FFEDE6;
+      --secondary: #F4A261;
+      --accent-amber: #E9C46A;
+      --accent-rose: #D94E67;
+      --text-dark: #2D1B14;
+      --text-muted: #6B4F43;
+      --border-warm: #EDD8C4;
+      --shadow-sm: 0 4px 14px rgba(184, 66, 26, 0.08);
+      --shadow-md: 0 12px 32px rgba(184, 66, 26, 0.12);
+      --radius-lg: 20px;
+      --radius-md: 14px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: var(--bg-cream);
+      color: var(--text-dark);
+      line-height: 1.65;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    h1, h2, h3, .brand-title {
+      font-family: 'Fraunces', serif;
+      line-height: 1.2;
+    }
+
+    /* Navigation Bar */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 248, 240, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-warm);
+    }
+
+    .nav-container {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 1rem 1.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: var(--text-dark);
+    }
+
+    .brand-badge {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      display: grid;
+      place-items: center;
+      color: #fff;
+      font-weight: 800;
+      font-size: 1.15rem;
+      box-shadow: 0 4px 10px rgba(224, 90, 43, 0.25);
+    }
+
+    .brand-title {
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--text-dark);
+    }
+
+    .brand-sub {
+      display: block;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--primary);
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    nav {
+      display: flex;
+      gap: 0.5rem;
+      background: var(--bg-peach);
+      padding: 0.35rem;
+      border-radius: 999px;
+      border: 1px solid var(--border-warm);
+    }
+
+    .nav-btn {
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 600;
+      font-size: 0.9rem;
+      padding: 0.55rem 1.15rem;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.25s ease;
+    }
+
+    .nav-btn:hover {
+      color: var(--primary-dark);
+      background: rgba(255, 255, 255, 0.55);
+    }
+
+    .nav-btn.active {
+      background: var(--primary);
+      color: #fff;
+      box-shadow: 0 4px 12px rgba(224, 90, 43, 0.28);
+    }
+
+    /* Main Container & Pages */
+    main {
+      flex: 1;
+      max-width: 1140px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 2.25rem 1.5rem 4rem;
+    }
+
+    .page {
+      display: none;
+      animation: fadeIn 0.35s ease;
+    }
+
+    .page.active {
+      display: block;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Hero Section (Page 1) */
+    .hero {
+      background: linear-gradient(135deg, #FFF1E3 0%, #FFE2C8 100%);
+      border: 1px solid var(--border-warm);
+      border-radius: var(--radius-lg);
+      padding: 2.75rem;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 2.5rem;
+      align-items: center;
+      box-shadow: var(--shadow-md);
+      margin-bottom: 2.5rem;
+    }
+
+    .pill-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      background: #fff;
+      color: var(--primary-dark);
+      font-weight: 700;
+      font-size: 0.8rem;
+      padding: 0.4rem 0.9rem;
+      border-radius: 999px;
+      border: 1px solid var(--border-warm);
+      margin-bottom: 1rem;
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 3.6vw, 2.9rem);
+      color: var(--text-dark);
+      margin-bottom: 1rem;
+    }
+
+    .hero h1 span {
+      color: var(--primary);
+    }
+
+    .hero p {
+      font-size: 1.05rem;
+      color: var(--text-muted);
+      margin-bottom: 1.75rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      padding: 0.85rem 1.5rem;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      cursor: pointer;
+      transition: transform 0.2s ease, background 0.2s ease;
+      box-shadow: 0 6px 16px rgba(224, 90, 43, 0.25);
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-dark);
+      transform: translateY(-2px);
+    }
+
+    .btn-secondary {
+      background: #fff;
+      color: var(--text-dark);
+      border: 1px solid var(--border-warm);
+      padding: 0.85rem 1.4rem;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .hero-illustration {
+      background: #fff;
+      border-radius: var(--radius-lg);
+      padding: 1.25rem;
+      border: 1px solid var(--border-warm);
+      box-shadow: var(--shadow-sm);
+      text-align: center;
+    }
+
+    .hero-illustration figcaption {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      margin-top: 0.65rem;
+      font-weight: 500;
+    }
+
+    /* KPI Strip */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.25rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .kpi-card {
+      background: var(--surface);
+      border: 1px solid var(--border-warm);
+      border-radius: var(--radius-md);
+      padding: 1.35rem 1.5rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .kpi-label {
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--text-muted);
+      margin-bottom: 0.35rem;
+    }
+
+    .kpi-value {
+      font-family: 'Fraunces', serif;
+      font-size: 2rem;
+      font-weight: 800;
+      color: var(--primary);
+    }
+
+    .kpi-desc {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-top: 0.25rem;
+    }
+
+    /* Cards & Sections */
+    .section-header {
+      margin-bottom: 1.75rem;
+    }
+
+    .section-header h2 {
+      font-size: 2rem;
+      color: var(--text-dark);
+      margin-bottom: 0.45rem;
+    }
+
+    .section-header p {
+      color: var(--text-muted);
+      max-width: 760px;
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border-warm);
+      border-radius: var(--radius-lg);
+      padding: 1.75rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .card h3 {
+      font-size: 1.3rem;
+      margin-bottom: 0.75rem;
+      color: var(--text-dark);
+    }
+
+    .card p {
+      color: var(--text-muted);
+      font-size: 0.96rem;
+    }
+
+    .feature-list {
+      list-style: none;
+      margin-top: 1rem;
+      display: grid;
+      gap: 0.75rem;
+    }
+
+    .feature-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.65rem;
+      font-size: 0.95rem;
+      color: var(--text-dark);
+    }
+
+    .dot-icon {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: var(--primary-light);
+      color: var(--primary);
+      font-weight: 800;
+      font-size: 0.78rem;
+      display: inline-grid;
+      place-items: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    /* Page 2: Jamovi Analysis Styles */
+    .jamovi-banner {
+      background: var(--surface-warm);
+      border-left: 5px solid var(--primary);
+      border-radius: var(--radius-md);
+      padding: 1.15rem 1.4rem;
+      margin-bottom: 2rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .jamovi-badge {
+      background: var(--text-dark);
+      color: #FFF8F0;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 0.35rem 0.8rem;
+      border-radius: 8px;
+      letter-spacing: 0.03em;
+    }
+
+    .analysis-grid {
+      display: grid;
+      gap: 2rem;
+    }
+
+    .jamovi-card {
+      background: var(--surface);
+      border: 1px solid var(--border-warm);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .jamovi-card-header {
+      background: #FAF2EA;
+      padding: 1.15rem 1.65rem;
+      border-bottom: 1px solid var(--border-warm);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .jamovi-card-header h3 {
+      font-size: 1.25rem;
+      color: var(--text-dark);
+    }
+
+    .jamovi-module-tag {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--primary-dark);
+      background: #FFE5D6;
+      padding: 0.3rem 0.75rem;
+      border-radius: 999px;
+    }
+
+    .jamovi-body {
+      padding: 1.65rem;
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 1.75rem;
+      align-items: center;
+    }
+
+    /* APA / Jamovi Table */
+    .jamovi-table-wrap {
+      overflow-x: auto;
+      margin-top: 1rem;
+    }
+
+    table.jamovi-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.88rem;
+      text-align: right;
+    }
+
+    table.jamovi-table th:first-child,
+    table.jamovi-table td:first-child {
+      text-align: left;
+    }
+
+    table.jamovi-table thead tr {
+      border-top: 2px solid var(--text-dark);
+      border-bottom: 1px solid var(--text-dark);
+    }
+
+    table.jamovi-table th {
+      padding: 0.55rem 0.65rem;
+      font-weight: 700;
+      color: var(--text-dark);
+    }
+
+    table.jamovi-table td {
+      padding: 0.5rem 0.65rem;
+      color: var(--text-muted);
+    }
+
+    table.jamovi-table tbody tr:last-child {
+      border-bottom: 2px solid var(--text-dark);
+    }
+
+    .chart-box {
+      background: #FFFCF8;
+      border: 1px solid var(--border-warm);
+      border-radius: var(--radius-md);
+      padding: 1rem;
+    }
+
+    .interpretation-box {
+      background: var(--bg-cream);
+      border-radius: var(--radius-md);
+      padding: 1.25rem;
+      border: 1px solid var(--border-warm);
+    }
+
+    .interpretation-box h4 {
+      font-size: 0.95rem;
+      color: var(--primary-dark);
+      margin-bottom: 0.5rem;
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .interpretation-box p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin-bottom: 0.75rem;
+    }
+
+    .interpretation-box p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Page 3: Expo Recommendations */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .filter-chip {
+      border: 1px solid var(--border-warm);
+      background: var(--surface);
+      color: var(--text-muted);
+      padding: 0.5rem 1.05rem;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.88rem;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .filter-chip:hover,
+    .filter-chip.active {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
+
+    .expo-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      gap: 1.5rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .expo-card {
+      background: var(--surface);
+      border: 1px solid var(--border-warm);
+      border-radius: var(--radius-lg);
+      padding: 1.65rem;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.2s ease;
+    }
+
+    .expo-card:hover {
+      transform: translateY(-4px);
+    }
+
+    .expo-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 1rem;
+    }
+
+    .expo-icon {
+      width: 46px;
+      height: 46px;
+      border-radius: 14px;
+      background: var(--primary-light);
+      display: grid;
+      place-items: center;
+      font-size: 1.45rem;
+    }
+
+    .expo-stat-badge {
+      background: #FFF1D6;
+      color: #9A5B00;
+      font-weight: 700;
+      font-size: 0.78rem;
+      padding: 0.35rem 0.75rem;
+      border-radius: 999px;
+    }
+
+    .expo-card h3 {
+      font-size: 1.25rem;
+      margin-bottom: 0.6rem;
+    }
+
+    .expo-card p {
+      font-size: 0.93rem;
+      color: var(--text-muted);
+      margin-bottom: 1.15rem;
+    }
+
+    .expo-meta {
+      border-top: 1px dashed var(--border-warm);
+      padding-top: 0.85rem;
+      font-size: 0.84rem;
+      color: var(--text-dark);
+      display: flex;
+      justify-content: space-between;
+      gap: 0.5rem;
+    }
+
+    /* Schedule Table */
+    .schedule-card {
+      background: linear-gradient(135deg, #FFF5EB 0%, #FFEAD6 100%);
+      border: 1px solid var(--border-warm);
+      border-radius: var(--radius-lg);
+      padding: 2rem;
+    }
+
+    .schedule-row {
+      display: grid;
+      grid-template-columns: 140px 1fr 160px;
+      gap: 1rem;
+      padding: 0.95rem 1rem;
+      background: #fff;
+      border-radius: 12px;
+      margin-top: 0.85rem;
+      border: 1px solid var(--border-warm);
+      align-items: center;
+    }
+
+    .schedule-time {
+      font-weight: 800;
+      color: var(--primary);
+      font-size: 0.92rem;
+    }
+
+    .schedule-zone {
+      text-align: right;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--text-muted);
+    }
+
+    footer {
+      background: var(--text-dark);
+      color: #F5E6D8;
+      padding: 1.75rem 1.5rem;
+      text-align: center;
+      font-size: 0.88rem;
+    }
+
+    footer span {
+      color: var(--secondary);
+      font-weight: 700;
+    }
+
+    @media (max-width: 860px) {
+      .hero,
+      .jamovi-body {
+        grid-template-columns: 1fr;
+      }
+
+      .schedule-row {
+        grid-template-columns: 1fr;
+        gap: 0.3rem;
+      }
+
+      .schedule-zone {
+        text-align: left;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="nav-container">
+      <a href="#inicio" class="brand" onclick="navigateTo('inicio'); return false;">
+        <div class="brand-badge">26</div>
+        <div>
+          <span class="brand-title">Tendencias Cultura Pop Prepa 2026</span>
+          <span class="brand-sub">Observatorio Estudiantil &amp; Expo Escolar</span>
+        </div>
+      </a>
+
+      <nav aria-label="Navegación principal">
+        <button class="nav-btn active" data-page="inicio" onclick="navigateTo('inicio')">1. Inicio</button>
+        <button class="nav-btn" data-page="resultados" onclick="navigateTo('resultados')">2. Resultados de análisis</button>
+        <button class="nav-btn" data-page="recomendaciones" onclick="navigateTo('recomendaciones')">3. Recomendaciones Expo</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- PÁGINA 1: INICIO -->
+    <section id="page-inicio" class="page active">
+      <div class="hero">
+        <div>
+          <span class="pill-tag">✨ Estudio Cuantitativo • Generación 2026</span>
+          <h1>Tendencias <span>Cultura Pop</span> Prepa 2026</h1>
+          <p>
+            Un proyecto de investigación estudiantil que analiza los hábitos de consumo digital, videojuegos, música, series y comunidades fandom entre estudiantes de preparatoria para diseñar una <strong>Expo Cultura Pop</strong> auténtica y participativa.
+          </p>
+          <div class="hero-actions">
+            <button class="btn-primary" onclick="navigateTo('resultados')">Explorar gráficos de Jamovi →</button>
+            <button class="btn-secondary" onclick="navigateTo('recomendaciones')">Ver propuestas para la Expo</button>
+          </div>
+        </div>
+
+        <figure class="hero-illustration">
+          <svg viewBox="0 0 460 340" width="100%" height="auto" role="img" aria-label="Ilustración cálida de entretenimiento juvenil: audífonos, control de videojuegos, cámara de cine, notas musicales y palomitas">
+            <defs>
+              <linearGradient id="warmBg" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#FFE5CC" />
+                <stop offset="100%" stop-color="#FFD0B5" />
+              </linearGradient>
+              <linearGradient id="coralGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#E05A2B" />
+                <stop offset="100%" stop-color="#D94E67" />
+              </linearGradient>
+              <linearGradient id="amberGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#F4A261" />
+                <stop offset="100%" stop-color="#E9C46A" />
+              </linearGradient>
+            </defs>
+
+            <!-- Fondo circular cálido -->
+            <rect x="10" y="10" width="440" height="320" rx="24" fill="url(#warmBg)" />
+            <circle cx="230" cy="175" r="120" fill="#FFF8F0" opacity="0.85" />
+            <circle cx="95" cy="70" r="28" fill="#F4A261" opacity="0.35" />
+            <circle cx="375" cy="265" r="36" fill="#E05A2B" opacity="0.2" />
+
+            <!-- Estrellas decorativas -->
+            <path d="M85 135 L90 148 L103 153 L90 158 L85 171 L80 158 L67 153 L80 148 Z" fill="#E05A2B" />
+            <path d="M375 82 L379 92 L389 96 L379 100 L375 110 L371 100 L361 96 L371 92 Z" fill="#D94E67" />
+            <circle cx="345" cy="145" r="6" fill="#E9C46A" />
+            <circle cx="115" cy="240" r="7" fill="#F4A261" />
+
+            <!-- Audífonos juveniles (centro-arriba) -->
+            <path d="M160 155 C160 102, 300 102, 300 155" fill="none" stroke="#2D1B14" stroke-width="12" stroke-linecap="round" />
+            <path d="M168 152 C168 110, 292 110, 292 152" fill="none" stroke="url(#coralGrad)" stroke-width="6" stroke-linecap="round" />
+            <rect x="142" y="142" width="26" height="48" rx="12" fill="url(#coralGrad)" />
+            <rect x="292" y="142" width="26" height="48" rx="12" fill="url(#coralGrad)" />
+            <rect x="163" y="148" width="9" height="36" rx="4" fill="#2D1B14" />
+            <rect x="288" y="148" width="9" height="36" rx="4" fill="#2D1B14" />
+
+            <!-- Notas musicales flotando -->
+            <g fill="#B8421A">
+              <circle cx="212" cy="84" r="7" />
+              <rect x="217" y="54" width="4" height="30" rx="2" />
+              <path d="M217 54 L238 49 L238 56 L217 61 Z" />
+              <circle cx="233" cy="79" r="7" />
+              <rect x="235" y="49" width="4" height="30" rx="2" />
+            </g>
+
+            <!-- Control de videojuegos (izquierda-abajo) -->
+            <g transform="translate(88, 198) rotate(-8)">
+              <rect x="0" y="12" width="126" height="62" rx="30" fill="#2D1B14" />
+              <rect x="8" y="18" width="110" height="50" rx="24" fill="#3D261D" />
+              <!-- Cruceta -->
+              <rect x="28" y="33" width="8" height="22" rx="2" fill="#E9C46A" />
+              <rect x="21" y="40" width="22" height="8" rx="2" fill="#E9C46A" />
+              <!-- Botones -->
+              <circle cx="92" cy="36" r="5.5" fill="#E05A2B" />
+              <circle cx="104" cy="44" r="5.5" fill="#F4A261" />
+              <circle cx="80" cy="44" r="5.5" fill="#E9C46A" />
+              <circle cx="92" cy="52" r="5.5" fill="#D94E67" />
+            </g>
+
+            <!-- Bote de palomitas y claqueta de cine (derecha-abajo) -->
+            <g transform="translate(262, 196) rotate(6)">
+              <!-- Palomitas -->
+              <circle cx="32" cy="18" r="10" fill="#FFF8F0" stroke="#E9C46A" stroke-width="2" />
+              <circle cx="46" cy="14" r="11" fill="#FFF8F0" stroke="#E9C46A" stroke-width="2" />
+              <circle cx="60" cy="19" r="10" fill="#FFF8F0" stroke="#E9C46A" stroke-width="2" />
+              <polygon points="22,24 70,24 63,82 29,82" fill="#E05A2B" rx="4" />
+              <polygon points="33,24 41,24 39,82 33,82" fill="#FFF8F0" />
+              <polygon points="51,24 59,24 57,82 51,82" fill="#FFF8F0" />
+            </g>
+
+            <!-- Pantalla streaming / redes (centro-abajo) -->
+            <rect x="195" y="195" width="76" height="54" rx="12" fill="url(#amberGrad)" stroke="#2D1B14" stroke-width="3" />
+            <polygon points="226,211 226,233 245,222" fill="#2D1B14" />
+
+            <!-- Etiqueta inferior SVG -->
+            <rect x="125" y="286" width="210" height="28" rx="14" fill="#2D1B14" />
+            <text x="230" y="304" text-anchor="middle" fill="#FFF8F0" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="700">
+              MÚSICA • GAMING • STREAMING
+            </text>
+          </svg>
+          <figcaption>Entretenimiento juvenil 2026: convergencia entre streaming, gaming y cultura musical.</figcaption>
+        </figure>
+      </div>
+
+      <!-- Indicadores clave -->
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <div class="kpi-label">Muestra analizada</div>
+          <div class="kpi-value">50</div>
+          <div class="kpi-desc">Estudiantes de 1.º a 3.º de preparatoria</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Consumo diario promedio</div>
+          <div class="kpi-value">3.8 h</div>
+          <div class="kpi-desc">En plataformas digitales y entretenimiento</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Categoría líder 2026</div>
+          <div class="kpi-value">Gaming &amp; Música</div>
+          <div class="kpi-desc">64% de preferencia principal combinada</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Interés en Expo Escolar</div>
+          <div class="kpi-value">88.4%</div>
+          <div class="kpi-desc">Disposición alta a participar en dinámicas</div>
+        </div>
+      </div>
+
+      <!-- Explicación del proyecto -->
+      <div class="section-header">
+        <h2>¿En qué consiste el proyecto?</h2>
+        <p>Conoce el propósito académico y cultural detrás del diagnóstico realizado en nuestra comunidad estudiantil.</p>
+      </div>
+
+      <div class="two-col">
+        <div class="card">
+          <h3>Objetivo General</h3>
+          <p>
+            Identificar, medir y analizar las preferencias actuales de cultura pop entre los jóvenes de preparatoria durante el ciclo 2026 mediante herramientas estadísticas en <strong>Jamovi</strong>, con el fin de transformar datos reales en actividades atractivas para la <strong>Expo Cultura Pop</strong>.
+          </p>
+          <ul class="feature-list">
+            <li><span class="dot-icon">1</span> Diagnóstico de formatos favoritos: videojuegos, música urbana/K-pop, anime, series y creadores de contenido.</li>
+            <li><span class="dot-icon">2</span> Análisis de horas semanales de exposición digital y su relación con la participación en eventos presenciales.</li>
+            <li><span class="dot-icon">3</span> Diseño de propuestas escolares basadas en evidencia cuantitativa.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Metodología y Herramientas</h3>
+          <p>
+            Los datos fueron recolectados mediante una encuesta estructurada y procesados estadísticamente utilizando <strong>Jamovi</strong> (análisis descriptivos, tablas de frecuencias y diagramas de dispersión) para garantizar rigor en la toma de decisiones del comité organizador.
+          </p>
+          <ul class="feature-list">
+            <li><span class="dot-icon">✓</span> <strong>Estadística Descriptiva:</strong> Media, mediana, desviación estándar y rangos intercuartílicos.</li>
+            <li><span class="dot-icon">✓</span> <strong>Análisis Bivariado:</strong> Gráficos de dispersión (<em>Scatterplots</em>) para detectar correlaciones entre tiempo de consumo e interés colaborativo.</li>
+            <li><span class="dot-icon">✓</span> <strong>Aplicación Práctica:</strong> Traducción directa de hallazgos a zonas temáticas dentro de la preparatoria.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- PÁGINA 2: RESULTADOS DE ANÁLISIS (JAMOVI) -->
+    <section id="page-resultados" class="page">
+      <div class="section-header">
+        <h2>Resultados de Análisis Estadístico</h2>
+        <p>Visualización de resultados procesados en Jamovi (<em>Descriptives</em> y <em>Scatterplot</em>) junto con su interpretación para la comunidad estudiantil (N = 50).</p>
+      </div>
+
+      <div class="jamovi-banner">
+        <div>
+          <strong>Software de análisis:</strong> Jamovi v2.6 • Módulos: <code>Exploration → Descriptives</code> y <code>Scatterplot</code> (N = 50)
+        </div>
+        <span class="jamovi-badge">Salida Estadística Estandarizada</span>
+      </div>
+
+      <div class="analysis-grid">
+        <!-- BLOQUE 1: DESCRIPTIVES - CATEGORÍA FAVORITA -->
+        <article class="jamovi-card">
+          <div class="jamovi-card-header">
+            <h3>1. Preferencia Principal de Cultura Pop (Descriptives)</h3>
+            <span class="jamovi-module-tag">Jamovi • Exploration &gt; Descriptives</span>
+          </div>
+          <div class="jamovi-body">
+            <div>
+              <div class="chart-box">
+                <svg viewBox="0 0 440 240" width="100%" height="auto" role="img" aria-label="Gráfico de barras estilo Jamovi sobre preferencias de cultura pop para N=50">
+                  <text x="220" y="20" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="700" fill="#2D1B14">Distribución de Preferencia Principal (N = 50)</text>
+                  <!-- Líneas guía -->
+                  <line x1="125" y1="40" x2="125" y2="195" stroke="#6B4F43" stroke-width="1.5" />
+                  <line x1="125" y1="195" x2="410" y2="195" stroke="#6B4F43" stroke-width="1.5" />
+                  <line x1="195" y1="40" x2="195" y2="195" stroke="#EDD8C4" stroke-dasharray="4" />
+                  <line x1="265" y1="40" x2="265" y2="195" stroke="#EDD8C4" stroke-dasharray="4" />
+                  <line x1="335" y1="40" x2="335" y2="195" stroke="#EDD8C4" stroke-dasharray="4" />
+
+                  <!-- Barra 1: Videojuegos y E-Sports (36% -> 18) -->
+                  <text x="118" y="65" text-anchor="end" font-size="11" font-weight="600" fill="#2D1B14">Videojuegos</text>
+                  <rect x="126" y="49" width="234" height="24" rx="5" fill="#E05A2B" />
+                  <text x="366" y="65" font-size="11" font-weight="700" fill="#2D1B14">36.0% (18)</text>
+
+                  <!-- Barra 2: Música / K-Pop / Urbano (28% -> 14) -->
+                  <text x="118" y="102" text-anchor="end" font-size="11" font-weight="600" fill="#2D1B14">Música y Fandom</text>
+                  <rect x="126" y="86" width="182" height="24" rx="5" fill="#F4A261" />
+                  <text x="314" y="102" font-size="11" font-weight="700" fill="#2D1B14">28.0% (14)</text>
+
+                  <!-- Barra 3: Series, Cine y Anime (22% -> 11) -->
+                  <text x="118" y="139" text-anchor="end" font-size="11" font-weight="600" fill="#2D1B14">Anime y Series</text>
+                  <rect x="126" y="123" width="143" height="24" rx="5" fill="#E9C46A" />
+                  <text x="275" y="139" font-size="11" font-weight="700" fill="#2D1B14">22.0% (11)</text>
+
+                  <!-- Barra 4: Creadores / TikTok / Arte Digital (14% -> 7) -->
+                  <text x="118" y="176" text-anchor="end" font-size="11" font-weight="600" fill="#2D1B14">Arte y Creadores</text>
+                  <rect x="126" y="160" width="91" height="24" rx="5" fill="#D94E67" />
+                  <text x="223" y="176" font-size="11" font-weight="700" fill="#2D1B14">14.0% (7)</text>
+
+                  <!-- Eje X -->
+                  <text x="125" y="212" text-anchor="middle" font-size="10" fill="#6B4F43">0%</text>
+                  <text x="195" y="212" text-anchor="middle" font-size="10" fill="#6B4F43">10%</text>
+                  <text x="265" y="212" text-anchor="middle" font-size="10" fill="#6B4F43">20%</text>
+                  <text x="335" y="212" text-anchor="middle" font-size="10" fill="#6B4F43">30%</text>
+                  <text x="405" y="212" text-anchor="middle" font-size="10" fill="#6B4F43">40%</text>
+                </svg>
+              </div>
+
+              <div class="jamovi-table-wrap">
+                <table class="jamovi-table">
+                  <thead>
+                    <tr>
+                      <th>Categoría Pop</th>
+                      <th>Frecuencia (n)</th>
+                      <th>% del Total</th>
+                      <th>% Acumulado</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Videojuegos y E-Sports</td>
+                      <td>18</td>
+                      <td>36.0%</td>
+                      <td>36.0%</td>
+                    </tr>
+                    <tr>
+                      <td>Música (Urbano / K-Pop / Pop)</td>
+                      <td>14</td>
+                      <td>28.0%</td>
+                      <td>64.0%</td>
+                    </tr>
+                    <tr>
+                      <td>Anime, Cine y Series</td>
+                      <td>11</td>
+                      <td>22.0%</td>
+                      <td>86.0%</td>
+                    </tr>
+                    <tr>
+                      <td>Creadores Digitales y Arte</td>
+                      <td>7</td>
+                      <td>14.0%</td>
+                      <td>100.0%</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <div class="interpretation-box">
+              <h4>📊 Explicación de los resultados</h4>
+              <p>
+                De acuerdo con la tabla de frecuencias obtenida en <strong>Jamovi</strong> sobre la muestra de <strong>N = 50</strong> estudiantes, los <strong>videojuegos y e-sports</strong> ocupan el primer lugar con un <strong>36.0%</strong> (18 alumnos), seguidos muy de cerca por la <strong>música y comunidades fandom</strong> con un <strong>28.0%</strong> (14 alumnos).
+              </p>
+              <p>
+                En conjunto, ambas categorías concentran al <strong>64.0%</strong> del estudiantado (32 alumnos), lo que demuestra que el entretenimiento interactivo y musical constituye el eje central de la identidad juvenil en la preparatoria en 2026.
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- BLOQUE 2: DESCRIPTIVES - HORAS DE CONSUMO E INTERÉS -->
+        <article class="jamovi-card">
+          <div class="jamovi-card-header">
+            <h3>2. Estadísticos Descriptivos: Horas Semanales e Interés en la Expo</h3>
+            <span class="jamovi-module-tag">Jamovi • Descriptives Table &amp; Boxplot</span>
+          </div>
+          <div class="jamovi-body">
+            <div>
+              <div class="chart-box">
+                <svg viewBox="0 0 440 220" width="100%" height="auto" role="img" aria-label="Diagrama de caja y distribución de horas semanales para N=50">
+                  <text x="220" y="20" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="700" fill="#2D1B14">Distribución de Horas Semanales de Consumo (Media = 26.4 h | N = 50)</text>
+                  <!-- Eje -->
+                  <line x1="50" y1="165" x2="395" y2="165" stroke="#6B4F43" stroke-width="1.5" />
+                  <!-- Violín/Distribución suavizada -->
+                  <path d="M75 164 C115 162, 145 120, 185 80 C215 50, 245 50, 275 82 C310 120, 340 160, 375 164 Z" fill="#F4A261" opacity="0.35" />
+                  <!-- Boxplot horizontal -->
+                  <line x1="95" y1="115" x2="355" y2="115" stroke="#2D1B14" stroke-width="2" />
+                  <line x1="95" y1="103" x2="95" y2="127" stroke="#2D1B14" stroke-width="2" />
+                  <line x1="355" y1="103" x2="355" y2="127" stroke="#2D1B14" stroke-width="2" />
+                  <!-- Caja IQR -->
+                  <rect x="165" y="93" width="125" height="44" rx="6" fill="#E05A2B" opacity="0.88" stroke="#2D1B14" stroke-width="2" />
+                  <!-- Mediana -->
+                  <line x1="226" y1="93" x2="226" y2="137" stroke="#FFF8F0" stroke-width="3" />
+                  <!-- Punto Media -->
+                  <circle cx="232" cy="115" r="5" fill="#E9C46A" stroke="#2D1B14" stroke-width="1.5" />
+
+                  <!-- Etiquetas -->
+                  <text x="226" y="82" text-anchor="middle" font-size="10" font-weight="700" fill="#2D1B14">Mediana = 25.5 h</text>
+                  <text x="95" y="183" text-anchor="middle" font-size="10" fill="#6B4F43">8 h (Mín)</text>
+                  <text x="165" y="183" text-anchor="middle" font-size="10" fill="#6B4F43">19 h (Q1)</text>
+                  <text x="290" y="183" text-anchor="middle" font-size="10" fill="#6B4F43">33 h (Q3)</text>
+                  <text x="355" y="183" text-anchor="middle" font-size="10" fill="#6B4F43">45 h (Máx)</text>
+                </svg>
+              </div>
+
+              <div class="jamovi-table-wrap">
+                <table class="jamovi-table">
+                  <thead>
+                    <tr>
+                      <th>Variable Evaluada</th>
+                      <th>N</th>
+                      <th>Media</th>
+                      <th>DE</th>
+                      <th>Mediana</th>
+                      <th>Mín - Máx</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Horas semanales cultura pop</td>
+                      <td>50</td>
+                      <td>26.4</td>
+                      <td>8.92</td>
+                      <td>25.5</td>
+                      <td>8.0 – 45.0</td>
+                    </tr>
+                    <tr>
+                      <td>Interés en Expo (escala 1–10)</td>
+                      <td>50</td>
+                      <td>8.65</td>
+                      <td>1.42</td>
+                      <td>9.0</td>
+                      <td>4.0 – 10.0</td>
+                    </tr>
+                    <tr>
+                      <td>Gasto mensual merchandising (MXN)</td>
+                      <td>50</td>
+                      <td>$340</td>
+                      <td>$165</td>
+                      <td>$300</td>
+                      <td>$0 – $850</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <div class="interpretation-box">
+              <h4>📈 Explicación de los resultados</h4>
+              <p>
+                Los estadísticos descriptivos sobre <strong>N = 50</strong> indican que el alumnado dedica en promedio <strong>26.4 horas semanales</strong> (DE = 8.92) a contenidos de cultura pop, equivalente a casi 3.8 horas diarias. La cercanía entre la media (26.4) y la mediana (25.5) muestra una distribución simétrica sin sesgos extremos.
+              </p>
+              <p>
+                Asimismo, el indicador de <strong>interés en la Expo Cultura Pop</strong> alcanzó una media de <strong>8.65 sobre 10</strong> con baja dispersión (DE = 1.42), confirmando un entusiasmo generalizado entre los estudiantes de todos los semestres.
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- BLOQUE 3: SCATTERPLOT - CORRELACIÓN -->
+        <article class="jamovi-card">
+          <div class="jamovi-card-header">
+            <h3>3. Relación entre Consumo Digital y Participación Activa (Scatterplot)</h3>
+            <span class="jamovi-module-tag">Jamovi • Exploration &gt; Scatterplot</span>
+          </div>
+          <div class="jamovi-body">
+            <div>
+              <div class="chart-box">
+                <svg viewBox="0 0 440 250" width="100%" height="auto" role="img" aria-label="Diagrama de dispersión estilo Jamovi con línea de regresión positiva para N=50">
+                  <text x="220" y="20" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="700" fill="#2D1B14">Horas de Consumo vs. Disposición a Participar (N = 50, r = 0.74)</text>
+
+                  <!-- Ejes -->
+                  <line x1="60" y1="35" x2="60" y2="205" stroke="#6B4F43" stroke-width="1.5" />
+                  <line x1="60" y1="205" x2="405" y2="205" stroke="#6B4F43" stroke-width="1.5" />
+
+                  <!-- Banda de confianza -->
+                  <polygon points="80,185 385,68 385,42 80,165" fill="#F4A261" opacity="0.22" />
+                  <!-- Línea de tendencia -->
+                  <line x1="80" y1="175" x2="385" y2="55" stroke="#E05A2B" stroke-width="3" />
+
+                  <!-- Puntos de dispersión -->
+                  <g fill="#2D1B14" opacity="0.82">
+                    <circle cx="95" cy="178" r="4.5" />
+                    <circle cx="112" cy="162" r="4.5" />
+                    <circle cx="128" cy="168" r="4.5" />
+                    <circle cx="145" cy="145" r="4.5" />
+                    <circle cx="160" cy="152" r="4.5" />
+                    <circle cx="176" cy="134" r="4.5" />
+                    <circle cx="192" cy="128" r="4.5" />
+                    <circle cx="205" cy="140" r="4.5" />
+                    <circle cx="220" cy="115" r="4.5" />
+                    <circle cx="235" cy="110" r="4.5" />
+                    <circle cx="252" cy="118" r="4.5" />
+                    <circle cx="268" cy="96" r="4.5" />
+                    <circle cx="285" cy="90" r="4.5" />
+                    <circle cx="302" cy="102" r="4.5" />
+                    <circle cx="318" cy="78" r="4.5" />
+                    <circle cx="335" cy="72" r="4.5" />
+                    <circle cx="352" cy="65" r="4.5" />
+                    <circle cx="372" cy="54" r="4.5" />
+                  </g>
+
+                  <!-- Etiquetas ejes -->
+                  <text x="232" y="235" text-anchor="middle" font-size="11" font-weight="600" fill="#2D1B14">Horas semanales de consumo digital</text>
+                  <text x="22" y="120" text-anchor="middle" font-size="11" font-weight="600" fill="#2D1B14" transform="rotate(-90 22 120)">Interés Expo (1–10)</text>
+                </svg>
+              </div>
+            </div>
+
+            <div class="interpretation-box">
+              <h4>🔗 Explicación de los resultados</h4>
+              <p>
+                El diagrama de dispersión (<em>Scatterplot</em>) generado en Jamovi para los <strong>50 estudiantes</strong> revela una <strong>correlación positiva fuerte (r = 0.74, p &lt; .001)</strong> entre las horas semanales de consumo digital y la disposición para participar activamente en actividades escolares.
+              </p>
+              <p>
+                Esto significa que los estudiantes con mayor afinidad digital no buscan ser espectadores pasivos: desean espacios presenciales donde competir, mostrar su talento artístico, intercambiar coleccionables y convivir con pares que comparten sus intereses.
+              </p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- PÁGINA 3: RECOMENDACIONES PARA LA EXPO CULTURA POP -->
+    <section id="page-recomendaciones" class="page">
+      <div class="section-header">
+        <h2>Recomendaciones para la Expo Cultura Pop 2026</h2>
+        <p>Propuestas concretas de actividades escolares diseñadas directamente a partir de los resultados estadísticos de la encuesta (N = 50).</p>
+      </div>
+
+      <!-- Filtros interactivos -->
+      <div class="filter-bar" role="group" aria-label="Filtrar actividades por categoría">
+        <button class="filter-chip active" onclick="filterExpo('all', this)">Todas las propuestas (6)</button>
+        <button class="filter-chip" onclick="filterExpo('gaming', this)">🎮 Gaming y E-Sports</button>
+        <button class="filter-chip" onclick="filterExpo('musica', this)">🎵 Música y Escenario</button>
+        <button class="filter-chip" onclick="filterExpo('anime', this)">🎬 Anime, Cine y Cosplay</button>
+        <button class="filter-chip" onclick="filterExpo('arte', this)">🎨 Arte y Cultura Digital</button>
+      </div>
+
+      <div class="expo-grid" id="expo-grid">
+        <!-- Propuesta 1 -->
+        <article class="expo-card" data-category="gaming">
+          <div>
+            <div class="expo-top">
+              <div class="expo-icon">🎮</div>
+              <span class="expo-stat-badge">Respaldo: 36.0% (18/50 alumnos)</span>
+            </div>
+            <h3>Copa Relámpago Inter-Grupos E-Sports</h3>
+            <p>
+              Torneo eliminatorio en vivo de títulos competitivos populares (estilo <em>Mario Kart / Rocket League / Super Smash</em>) con narración estudiantil en pantalla gigante en el auditorio.
+            </p>
+          </div>
+          <div class="expo-meta">
+            <span><strong>Espacio:</strong> Auditorio Principal</span>
+            <span><strong>Duración:</strong> 2 horas</span>
+          </div>
+        </article>
+
+        <!-- Propuesta 2 -->
+        <article class="expo-card" data-category="musica">
+          <div>
+            <div class="expo-top">
+              <div class="expo-icon">🎤</div>
+              <span class="expo-stat-badge">Respaldo: 28.0% (14/50 alumnos)</span>
+            </div>
+            <h3>Random Play Dance &amp; Batalla de Playlists</h3>
+            <p>
+              Dinámica abierta en la explanada central donde suenan fragmentos de éxitos urbanos, pop y K-pop de 2026 para que los grupos pasen al centro a bailar o adivinar canciones por puntos.
+            </p>
+          </div>
+          <div class="expo-meta">
+            <span><strong>Espacio:</strong> Explanada Cívica</span>
+            <span><strong>Duración:</strong> 90 min</span>
+          </div>
+        </article>
+
+        <!-- Propuesta 3 -->
+        <article class="expo-card" data-category="anime">
+          <div>
+            <div class="expo-top">
+              <div class="expo-icon">👘</div>
+              <span class="expo-stat-badge">Respaldo: 22.0% (11/50 alumnos)</span>
+            </div>
+            <h3>Pasarela Cosplay &amp; Trivia de Series y Anime</h3>
+            <p>
+              Concurso amistoso de caracterización con materiales reciclados o caseros, acompañado de una ronda rápida de trivia audiovisual sobre estrenos de cine, animación y cultura geek.
+            </p>
+          </div>
+          <div class="expo-meta">
+            <span><strong>Espacio:</strong> Foro Cultural</span>
+            <span><strong>Duración:</strong> 75 min</span>
+          </div>
+        </article>
+
+        <!-- Propuesta 4 -->
+        <article class="expo-card" data-category="arte">
+          <div>
+            <div class="expo-top">
+              <div class="expo-icon">🖌️</div>
+              <span class="expo-stat-badge">Respaldo: 14.0% (7/50 alumnos)</span>
+            </div>
+            <h3>Callejón de Artistas y Fanzines Estudiantiles</h3>
+            <p>
+              Stands para que alumnos ilustradores, diseñadores y creadores de stickers o pines expongan e intercambien sus obras originales inspiradas en tendencias 2026.
+            </p>
+          </div>
+          <div class="expo-meta">
+            <span><strong>Espacio:</strong> Corredor Central</span>
+            <span><strong>Duración:</strong> Jornada completa</span>
+          </div>
+        </article>
+
+        <!-- Propuesta 5 -->
+        <article class="expo-card" data-category="musica">
+          <div>
+            <div class="expo-top">
+              <div class="expo-icon">🎧</div>
+              <span class="expo-stat-badge">Correlación r = 0.74</span>
+            </div>
+            <h3>Taller Express: Producción Musical y Podcast</h3>
+            <p>
+              Estación práctica guiada por estudiantes avanzados y docentes de informática/arte para crear beats básicos y grabar cápsulas de reseñas culturales en vivo.
+            </p>
+          </div>
+          <div class="expo-meta">
+            <span><strong>Espacio:</strong> Aula Multimedia</span>
+            <span><strong>Duración:</strong> 2 sesiones de 45 min</span>
+          </div>
+        </article>
+
+        <!-- Propuesta 6 -->
+        <article class="expo-card" data-category="gaming">
+          <div>
+            <div class="expo-top">
+              <div class="expo-icon">🕹️</div>
+              <span class="expo-stat-badge">Media gasto: $300 MXN</span>
+            </div>
+            <h3>Zona Retro &amp; Trueque Coleccionable</h3>
+            <p>
+              Espacio sin costo de entrada con consolas clásicas cooperativas y mesa segura de intercambio de cartas, cómics, mangas y pósters entre estudiantes.
+            </p>
+          </div>
+          <div class="expo-meta">
+            <span><strong>Espacio:</strong> Biblioteca / Sala B</span>
+            <span><strong>Duración:</strong> Jornada completa</span>
+          </div>
+        </article>
+      </div>
+
+      <!-- Cronograma sugerido -->
+      <div class="schedule-card">
+        <h3>🗓️ Cronograma Sugerido para el Día de la Expo</h3>
+        <p style="color: var(--text-muted); margin-top: 0.3rem;">Distribución equilibrada de horarios para maximizar la asistencia según las preferencias detectadas en los 50 encuestados.</p>
+
+        <div class="schedule-row">
+          <div class="schedule-time">09:00 – 10:30</div>
+          <div><strong>Inauguración + Apertura Callejón de Artistas y Zona Retro</strong></div>
+          <div class="schedule-zone">Corredor Central y Sala B</div>
+        </div>
+        <div class="schedule-row">
+          <div class="schedule-time">10:30 – 12:30</div>
+          <div><strong>Copa Relámpago Inter-Grupos E-Sports (Fase Final)</strong></div>
+          <div class="schedule-zone">Auditorio Principal</div>
+        </div>
+        <div class="schedule-row">
+          <div class="schedule-time">12:30 – 13:45</div>
+          <div><strong>Pasarela Cosplay &amp; Trivia Audiovisual Anime/Cine</strong></div>
+          <div class="schedule-zone">Foro Cultural</div>
+        </div>
+        <div class="schedule-row">
+          <div class="schedule-time">13:45 – 15:00</div>
+          <div><strong>Random Play Dance &amp; Premiación de Clausura</strong></div>
+          <div class="schedule-zone">Explanada Cívica</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p><span>Tendencias Cultura Pop Prepa 2026</span> • Proyecto Escolar de Análisis Estadístico con Jamovi (N = 50)</p>
+  </footer>
+
+  <script>
+    function navigateTo(pageId) {
+      document.querySelectorAll('.page').forEach(section => {
+        section.classList.remove('active');
+      });
+
+      const target = document.getElementById('page-' + pageId);
+      if (target) {
+        target.classList.add('active');
+      }
+
+      document.querySelectorAll('.nav-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.page === pageId);
+      });
+
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function filterExpo(category, clickedBtn) {
+      document.querySelectorAll('.filter-chip').forEach(chip => {
+        chip.classList.remove('active');
+      });
+      clickedBtn.classList.add('active');
+
+      document.querySelectorAll('.expo-card').forEach(card => {
+        if (category === 'all' || card.dataset.category === category) {
+          card.style.display = 'flex';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+  </script>
+</body>
+</html>
